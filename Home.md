@@ -1,7 +1,7 @@
-# Taller-club-robotica wiki!
+# Taller club robótica wiki!
 
-## [GitHub](https://github.com) es un sistema de control de versiones basado en Git, [Wikipedia]
-(https://es.wikipedia.org/wiki/Git).
+## [GitHub](https://github.com) es un sistema de control de versiones basado en Git, [Wikipedia](https://es.wikipedia.org/wiki/Git).
+
 * Es un repositorio gratuito y un espacio colaborativo.
 * Contiene todas las versiones de los cambios realizados
 * Puede descargarse toda la historia de un proyecto
