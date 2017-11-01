@@ -180,3 +180,51 @@ Empezaremos con la opción más rápida y fácil: hacer un fork. Esto nos pondr�
 * **Comentarios (disqus)**: Si tienes una cuenta en disqus, puedes activar los comentarios en tu 	blog.
 
 * **Google Analytics (google-analytics)**: puedes incluso medir las visitas a tu blog y qué hacen en él de forma muy sencilla con Google Analytics. Sólo tendrás que añadir el identificador correspondiente en este campo.
+
+
+# Sobre Markdown
+
+## Un poco de historia sobre [Markdown](https://es.wikipedia.org/wiki/Markdown)
+ > Esta herramienta fue creada en 2004 por [John Gruber](https://es.wikipedia.org/w/index.php?
+ title=John_Gruber&action=edit&redlink=1), y se distribuye de manera gratuita bajo una licencia [BSD](https://es.wikipedia.org/wiki/Licencia_BSD).
+
+ > Aunque en realidad Markdown también se considera un lenguaje que tiene la finalidad de permitir crear contenido de una manera sencilla de escribir, y que en todo momento mantenga un diseño legible, así que para simplificar puedes considerar Markdown como un método de escritura.
+
+## ¿Para qué sirve Markdown?
+
+ > Markdown será perfecto para ti sobre todo si publicas de manera constante en Internet, donde el lenguaje HTML está más que presente: WordPress, Squarespace, Jekyll…
+
+ > Además, Markdown está cada vez más extendido en el mundo “offline”. Nada te impedirá utilizar este lenguaje para tomar notas y apuntes de tus clases o reuniones en una determinada aplicación.
+
+ > Incluso podrías escribir un libro con él, ya que puedes exportar fácilmente el resultado final a un formato ePub.
+
+* Ir creando en el mismo taller, **negritas**, *cursivas* ***negritas en cursiva*** y más...
+
+# Esto es un H1
+Esto es un H1
+## Esto es un H2
+Esto es un H2
+### Esto es un H3
+Esto es un H3
+#### Esto es un H4
+Esto es un H4
+##### Esto es un H5
+Esto es un H5
+
+## Enlaces
+* Existen también dos maneras de crear enlaces, se pueden ver en la siguiente tabla:
+
+[Con titulo](http://joedicastro.com "titulo")
+Con titulo
+[Sin titulo](http://joedicastro.com)
+Sin titulo
+[Enlace 1][1], [Enlace 2][2], [Enlace 3][3]
+
+ [1]: http://joedicastro.com/consejos
+ [2]: http://joedicastro.com/consejos "Consejos"
+ [3]: http://joedicastro.com/
+Enlace 1, Enlace 2, Enlace 3
+Existe una manera adicional de crear enlaces automáticos para direcciones URL, simplemente encerrarla entre los caracteres menor < que y mayor que >:
+<http://joedicastro.com>
+http://joedicastro.com
+
