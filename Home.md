@@ -90,7 +90,7 @@
 `git status`
 
 * Más los de siempre
-`git pull` `git add .` git commit -a -m "Cambios realizado"` `git push`
+`git pull` `git add .` `git commit -a -m "Cambios realizado"` `git push`
 
 * Pero todo esto es muy bonito pero desde una consola y en local, si queremos algo más visible se puede hacer todo en la misma web de GitHub con cualquier navegador o desde programas (GUI clients) como estos:
 para [Windows](https://git-scm.com/download/gui/windows) o [Mac](https://git-scm.com/download/gui/mac)
