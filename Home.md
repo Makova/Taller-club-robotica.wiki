@@ -211,21 +211,3 @@ Esto es un H4
 ##### Esto es un H5
 Esto es un H5
 
-## Enlaces
-* Existen también dos maneras de crear enlaces, se pueden ver en la siguiente tabla:
-
-`[Con titulo](http://joedicastro.com "titulo")`
-Con titulo
-`[Sin titulo](http://joedicastro.com)`
-Sin titulo
-```
-[Enlace 1][1], [Enlace 2][2], [Enlace 3][3]
-
- [1]: http://joedicastro.com/consejos
- [2]: http://joedicastro.com/consejos "Consejos"
- [3]: http://joedicastro.com/
-```
-Enlace 1, Enlace 2, Enlace 3
-Existe una manera adicional de crear enlaces automáticos para direcciones URL, simplemente encerrarla entre los caracteres menor < que y mayor que >:
-`<http://joedicastro.com>` http://joedicastro.com
-
